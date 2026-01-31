@@ -1,0 +1,76 @@
+plugins {
+    id("java-library")
+    id("org.springframework.boot") version "3.5.9"
+    id("io.spring.dependency-management") version "1.1.7"
+    id("nu.studer.jooq") version "9.0"
+}
+
+group = "com.example"
+version = "0.0.1-SNAPSHOT"
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("org.springframework.boot:spring-boot-starter-web")
+    implementation("org.springframework.boot:spring-boot-starter-jooq")
+    implementation("org.slf4j:slf4j-api")
+    runtimeOnly("org.postgresql:postgresql")
+    jooqGenerator("org.postgresql:postgresql")
+    testImplementation("org.springframework.boot:spring-boot-starter-test")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+}
+
+jooq {
+    version = "3.19.22"
+    configurations {
+        create("main") {
+            generationTool {
+                logging = org.jooq.meta.jaxb.Logging.WARN
+                jdbc {
+                    driver = "org.postgresql.Driver"
+                    url = "jdbc:postgresql://localhost:5432/purchase_db"
+                    user = "postgres"
+                    password = "admin"
+                }
+                generator {
+                    name = "org.jooq.codegen.JavaGenerator"
+                    database {
+                        name = "org.jooq.meta.postgres.PostgresDatabase"
+                        includes = ".*"
+                        excludes = "^(Fly|XFly).*"
+                        inputSchema = "purchase"
+                    }
+                    target {
+                        packageName = "com.example.purchase_system.jooq"
+                        directory = "build/generated-src/jooq/main"
+                    }
+                    generate {
+                        javaTimeTypes = true
+                        records = true
+                        relations = true
+                        daos = false
+                        deprecated = false
+                        instanceFields = true
+                    }
+                }
+            }
+        }
+    }
+}
+
+tasks.named("compileJava") {
+    dependsOn(tasks.named("generateJooq"))
+}
+
+tasks.named("test") {
+    useJUnitPlatform()
+}
+

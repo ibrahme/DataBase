@@ -1,0 +1,101 @@
+2026-01-31 15:20:41 [main] INFO  c.e.p.PurchaseSystemApplication - Starting PurchaseSystemApplication using Java 17.0.17 with PID 33671 (/home/inside/Documents/purchase-system_db/build/classes/java/main started by inside in /home/inside/Documents/purchase-system_db)
+2026-01-31 15:20:41 [main] DEBUG c.e.p.PurchaseSystemApplication - Running with Spring Boot v3.5.9, Spring v6.2.15
+2026-01-31 15:20:41 [main] INFO  c.e.p.PurchaseSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-31 15:20:44 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-31 15:20:44 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-31 15:20:44 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-01-31 15:20:44 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-31 15:20:44 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3347 ms
+2026-01-31 15:20:47 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 13 mappings in 'requestMappingHandlerMapping'
+2026-01-31 15:20:47 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /static/**] in 'resourceHandlerMapping'
+2026-01-31 15:20:47 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-01-31 15:20:47 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-01-31 15:20:48 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-01-31 15:20:48 [main] INFO  c.e.p.PurchaseSystemApplication - Started PurchaseSystemApplication in 8.852 seconds (process running for 10.488)
+2026-01-31 15:22:55 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-31 15:22:55 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@10691729
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@711dbaa1
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-01-31 15:22:55 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/customers", parameters={}
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.purchase_system.controller.CustomerController#getAllCustomers()
+2026-01-31 15:22:55 [http-nio-8080-exec-1] INFO  org.jooq.Constants - 
+                                      
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@  @@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@  @@  @@    @@@@@@@@@@
+@@@@@@@@@@  @@@@  @@  @@    @@@@@@@@@@
+@@@@@@@@@@        @@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@        @@        @@@@@@@@@@
+@@@@@@@@@@    @@  @@  @@@@  @@@@@@@@@@
+@@@@@@@@@@    @@  @@  @@@@  @@@@@@@@@@
+@@@@@@@@@@        @@  @  @  @@@@@@@@@@
+@@@@@@@@@@        @@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@  @@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@  Thank you for using jOOQ 3.19.22 (Build date: 2025-04-02T12:42:59Z)
+                                      
+2026-01-31 15:22:55 [http-nio-8080-exec-1] INFO  org.jooq.Constants - 
+
+jOOQ tip of the day: Want to collect a flat representation of tree data into a hierarchy? Use this Collector based approach: https://blog.jooq.org/how-to-turn-a-list-of-flat-elements-into-a-hierarchy-in-java-sql-or-jooq/
+
+2026-01-31 15:22:55 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener - Executing query          : SELECT * FROM purchase.customer
+2026-01-31 15:22:55 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-31 15:22:56 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@617a8450
+2026-01-31 15:22:56 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-31 15:22:56 [http-nio-8080-exec-1] INFO  o.j.i.D.logVersionSupport - Version                  : Database version is supported by dialect POSTGRES: 16.11 (Ubuntu 16.11-0ubuntu0.24.04.1)
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener - Fetched result           : +-------------+--------------+------------+------------+-------------------------------+-------------------------------+---------------+------------------+---------------+---------+
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : |customer_code|customer_name |customer_inn|customer_kpp|customer_legal_address         |customer_postal_address        |customer_email |customer_code_main|is_organization|is_person|
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : +-------------+--------------+------------+------------+-------------------------------+-------------------------------+---------------+------------------+---------------+---------+
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : |CUST001      |ООО "Ромашка" |1234567890  |{null}      |{null}                         |{null}                         |{null}         |{null}            |true           |false    |
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : |CUST002      |ИП Иванов И.И.|0987654321  |{null}      |{null}                         |{null}                         |{null}         |{null}            |false          |true     |
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : |CUST003      |OOA qwerty    |32165478    |7894561     |voronej, rue. ruel, D. 2       |voronej, rue. ruel, D. 2       |example@ed.com |CUST001           |true           |false    |
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : |CUST004      |Филиал Москва |1122334452  |{null}      |{null}                         |{null}                         |gmail@gmail.com|CUST001           |true           |false    |
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : |CUST005      |ВГУИТ         |2547896540  |{null}      |Воронеж, Проспект Революции, 19|Воронеж, Проспект Революции, 19|post@vsuet.ru  |{null}            |true           |false    |
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener -                          : +-------------+--------------+------------+------------+-------------------------------+-------------------------------+---------------+------------------+---------------+---------+
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG org.jooq.tools.LoggerListener - Fetched row(s)           : 5
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[{customer_code=CUST001, customer_name=ООО "Ромашка", customer_inn=1234567890, customer_kpp=null, cu (truncated)...]
+2026-01-31 15:22:56 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/lots", parameters={}
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.purchase_system.controller.LotController#getAllLots()
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener - Executing query          : SELECT * FROM purchase.lot
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener - Fetched result           : +------+---------------------+-------------+--------+-------------+--------+---------------+---------------------+
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : |lot_id|lot_name             |customer_code|   price|currency_code|nds_rate|place_delivery |date_delivery        |
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : +------+---------------------+-------------+--------+-------------+--------+---------------+---------------------+
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : |     1|Ноутбук Lenovo       |CUST001      |50000.00|RUB          |20%     |Москва         |2024-12-31 18:00:00.0|
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : |     2|Кресло офисное       |CUST002      |15000.00|RUB          |20%     |Санкт-Петербург|2024-12-25 12:00:00.0|
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : |     3|Ноутбук Dell         |CUST003      |60000.00|RUB          |20%     |               |2026-01-24 00:00:00.0|
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : |     8|Thinkpad LVO90       |CUST005      |90000.00|RUB          |20%     |{null}         |2026-01-27 00:00:00.0|
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : |     5|Лот 5: Офисная мебель|CUST002      |30000.00|RUB          |18%     |{null}         |2026-01-13 00:00:00.0|
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener -                          : +------+---------------------+-------------+--------+-------------+--------+---------------+---------------------+
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG org.jooq.tools.LoggerListener - Fetched row(s)           : 5
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[{lot_id=1, lot_name=Ноутбук Lenovo, customer_code=CUST001, price=50000.00, currency_code=RUB, nds_r (truncated)...]
+2026-01-31 15:23:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-01-31 17:09:17 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-31 17:09:17 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-31 17:09:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-31 17:09:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-31 22:11:26 [main] INFO  c.e.p.PurchaseSystemApplication - Starting PurchaseSystemApplication using Java 17.0.17 with PID 3236 (C:\Users\ibrah\purchase-system_db\purchase-system_db\build\classes\java\main started by ibrah in C:\Users\ibrah\purchase-system_db\purchase-system_db)
+2026-01-31 22:11:26 [main] DEBUG c.e.p.PurchaseSystemApplication - Running with Spring Boot v3.5.9, Spring v6.2.15
+2026-01-31 22:11:26 [main] INFO  c.e.p.PurchaseSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-31 22:11:28 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-01-31 22:11:28 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-31 22:11:28 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-01-31 22:11:28 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-31 22:11:28 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1917 ms
+2026-01-31 22:11:29 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 13 mappings in 'requestMappingHandlerMapping'
+2026-01-31 22:11:29 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /static/**] in 'resourceHandlerMapping'
+2026-01-31 22:11:29 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-01-31 22:11:30 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-01-31 22:11:30 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-01-31 22:11:30 [main] INFO  c.e.p.PurchaseSystemApplication - Started PurchaseSystemApplication in 4.729 seconds (process running for 5.355)
